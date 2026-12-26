@@ -1,26 +1,95 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-mood="upper">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nova Starfall: under construction</title>
-<meta name="description" content="Nova Starfall. This website is under construction.">
+<title>Nova Starfall</title>
+<meta name="description" content="A sci-fi roleplay region in Second Life: a white city in the sky and the dark one beneath it.">
 <meta name="theme-color" content="#f3f6f7">
-<link rel="icon" href="mark.svg" type="image/svg+xml">
-<style>
-@font-face { font-family: Archivo; src: url(fonts/archivo-var.woff2) format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
-* { box-sizing: border-box; margin: 0; }
-html { background: #141211; }
-body { min-height: 100vh; min-height: 100svh; display: grid; grid-template-rows: 1fr auto; font: 400 1.125rem/1.5 Archivo, 'Helvetica Neue', Arial, sans-serif; }
-main { display: grid; align-content: end; padding: 12vh clamp(20px, 7vw, 120px) clamp(28px, 6vh, 64px); background: #f3f6f7; color: #16242e; }
-h1 { font-size: clamp(2.6rem, 9.5vw, 9rem); font-stretch: 118%; font-weight: 320; line-height: 1; letter-spacing: -.02em; }
-.state { padding: clamp(28px, 6vh, 64px) clamp(20px, 7vw, 120px) 12vh; background: #141211; color: #ddd3cb; border-top: 4px solid #35c6d8; }
-h2 { font-size: clamp(2.2rem, 7vw, 6rem); font-stretch: 62%; font-weight: 800; line-height: 1; }
-p { margin-top: .9em; color: #c6bab0; }
-</style>
+<meta property="og:title" content="Nova Starfall">
+<meta property="og:description" content="A sci-fi roleplay region in Second Life: a white city in the sky and the dark one beneath it.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://temujincalidius.github.io/nova-starfall/">
+<meta property="og:image" content="https://temujincalidius.github.io/nova-starfall/share.jpg">
+<link rel="canonical" href="https://temujincalidius.github.io/nova-starfall/">
+<link rel="icon" href="./mark.svg" type="image/svg+xml">
+<link rel="preload" href="./fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./style.css">
+<script src="./site.js" defer></script>
 </head>
-<body>
-<main><h1>Nova Starfall</h1></main>
-<section class="state"><h2>Under construction</h2><p>This website is being built. Please come back later.</p></section>
+<body class="home">
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top upper">
+<a class="word" href="./"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M10 1H22L31 10V16H1V10Z" fill="#fff" stroke="#16242e" stroke-width="1.6"/><path d="M1 16H31V22L22 31H10L1 22Z" fill="#1d1816" stroke="#8f4a2c" stroke-width="1.6"/><path d="M16 5V27" stroke="#0f8fa3" stroke-width="3"/></svg><span>Nova Starfall</span></a>
+<nav aria-label="Pages"><a href="./story/">Story</a><a href="./city/">City guide</a><a href="./characters/">Characters</a><a href="./news/">News</a><a href="./links/">Links</a></nav>
+</header>
+<main id="main">
+<section class="s-arrival upper" id="arrival" data-stop="Arrival">
+<h1>Nova <span>Starfall</span></h1>
+<div class="arrive-row"><div class="prose"><p>A white city on a platform in the sky, held up by thrusters. Underneath it, in the dark, there is another one.</p>
+<p>Nova Starfall is a sci-fi roleplay region in Second Life. It is an official SL Colonies Roleplay sim, brought to you by K&amp;K Studios.</p></div><div class="go"><p class="acts"><a class="btn solid" href="#the-lift">Take the lift down</a><a class="btn " href="https://maps.secondlife.com/secondlife/Nova%20Starfall/141/120/2503">Visit in Second Life</a></p><p class="new">New to Second Life? You need a free account and a viewer, the program you use to enter the world.</p></div></div>
+<div class="arrive-pic"><img src="./img/arrival-1536.webp" srcset="./img/arrival-480.webp 480w, ./img/arrival-800.webp 800w, ./img/arrival-1200.webp 1200w, ./img/arrival-1536.webp 1536w" sizes="(max-width:700px) 178vw, 100vw" width="1536" height="864" alt="The roof of La Lumiere seen from the air: a garden, tall curved fins and a small ship parked on the helipad, with glass pyramids behind." fetchpriority="high" decoding="async"></div>
+</section>
+<section class="s-avenues upper" id="the-avenues" data-stop="The avenues">
+<div class="wrap av-head"><h2>You arrive up here, where it is clean</h2></div>
+<div class="strip" tabindex="0" role="group" aria-label="View across the upper city, with place names"><div class="strip-in"><img src="./img/avenue-strip-1280.webp" srcset="./img/avenue-strip-480.webp 480w, ./img/avenue-strip-800.webp 800w, ./img/avenue-strip-1280.webp 1280w" sizes="(max-width:900px) 960px, 100vw" width="1280" height="322" alt="View across the city: steam towers on the left, the glass dome, the white fins of La Lumiere, glass pyramids and a red signal gate on the right." loading="lazy" decoding="async">
+<ul><li style="left:13%">Industrial plaza</li><li style="left:35%">Glass dome</li><li style="left:55%">La Lumiere</li><li style="left:70%">Glass pyramids</li></ul></div></div>
+<div class="wrap av-body"><div class="prose"><p>Wide avenues run between glass pyramids and a glass dome you can walk straight through. La Lumiere stands at the end of one of them, with a garden and a helipad on its roof.</p>
+<p><a href="./city/">See every place in the city guide</a></p></div><figure class="oct"><img src="./img/la-lumiere-532.webp" srcset="./img/la-lumiere-532.webp 532w" sizes="(max-width:760px) 90vw, 532px" width="532" height="600" alt="An avenue under white light arches, lined with hedges, leading to the tall glass front of La Lumiere." loading="lazy" decoding="async"></figure></div>
+</section>
+<section class="s-labs upper" id="research-labs" data-stop="Research labs">
+<div class="wrap labs-in"><figure class="oct"><img src="./img/research-labs-660.webp" srcset="./img/research-labs-480.webp 480w, ./img/research-labs-660.webp 660w" sizes="(max-width:760px) 100vw, 660px" width="660" height="306" alt="An eight-sided laboratory building in pale panels with a lit blue NOVA sign over its door." loading="lazy" decoding="async"></figure><div><h2>Nova Research Labs</h2><div class="prose"><p>There is a reception lobby, then security gates, then tubes with plants growing in them. The experiments and the specimens are kept on the upper floors.</p></div></div></div>
+</section>
+<section class="s-growing upper" id="living-here" data-stop="Living here">
+<div class="wrap grow-in"><div><h2>Colonies, crafting, farming, markets</h2><div class="prose"><p>Nova Starfall runs on SL Colonies Roleplay, the same game that is played across its other colonies. Here it takes the shape of this city.</p><p><a href="https://slcoloniesroleplay.com">How SL Colonies Roleplay works</a></p></div></div><div class="rows"><div><h3 id="sci-fi-fields">Sci-fi fields</h3>
+<p>Crops, grown on a platform in the sky.</p></div><div><h3 id="herb-towers">Herb towers</h3>
+<p>Herbs, grown upwards.</p></div><div><h3 id="marketplaces">Marketplaces</h3>
+<p>Where what you grow and make changes hands.</p></div></div></div>
+</section>
+<section class="s-plaza upper" id="industrial-plaza" data-stop="Industrial plaza">
+<div class="wrap plaza-in"><div><h2>The first rust</h2><div class="prose"><p>The industrial plaza has steam towers, brown plate and pipes. It is still the upper city, but it is the part that looks most like what is below.</p></div></div><figure class="cutc"><img src="./img/plaza-rust-568.webp" srcset="./img/plaza-rust-480.webp 480w, ./img/plaza-rust-568.webp 568w" sizes="(max-width:760px) 90vw, 568px" width="568" height="720" alt="The base of a steam tower in dark riveted plate, on a stained floor beside a hexagon-tiled walkway." loading="lazy" decoding="async"></figure></div>
+</section>
+<section class="s-lift upper" id="the-lift" data-stop="The lift">
+<div class="wrap lift-in"><h2>The lift goes down</h2><div class="prose"><p>One lift joins the two cities. It leaves from the clean side, passes the thrusters that hold everything up, and stops in Cyber City.</p>
+<p><a href="./city/getting-around/">Walking routes through both cities</a></p></div></div>
+<div class="lift-pic"><svg class="cut" viewBox="0 0 1440 1500" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+<defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9ff3ff" stop-opacity=".75"/><stop offset="1" stop-color="#9ff3ff" stop-opacity="0"/></linearGradient>
+<linearGradient id="g2" gradientUnits="userSpaceOnUse" x1="0" y1="455" x2="0" y2="1390"><stop offset="0" stop-color="#eef2f3"/><stop offset=".3" stop-color="#a99a8f"/><stop offset="1" stop-color="#7d4328"/></linearGradient></defs>
+<g class="up"><path class="rust" d="M300 430L313.44 240H382.56L396 430Z"/><path class="rl" d="M331.68 430L336.48 240M364.32 430L359.52 240M304.8 363.5H391.2M309.6 297H386.4"/><path class="rust" d="M410 430L423.44 240H492.56L506 430Z"/><path class="rl" d="M441.68 430L446.48 240M474.32 430L469.52 240M414.8 363.5H501.2M419.6 297H496.4"/><path d="M70 430L165 280L260 430Z"/><path class="ln" d="M165 280V430M102.30000000000001 379H227.7M133.65 329.5H196.35000000000002M102.30000000000001 379L165 430L227.7 379"/><path d="M536 430A74 63.64 0 0 1 684 430Z"/><path class="ln" d="M559.5 430Q561.8 385.6 610 366.4M589.7 430Q590.6 385.6 610 366.4M630.4 430Q629.4 385.6 610 366.4M660.5 430Q658.2 385.6 610 366.4M539.9 409.6H680.1M551.9 390.5H668.1"/><path class="dk" d="M594 430V408L600 400H620L626 408V430Z"/><path d="M800 430C796 300 808 210 826 160H884C902 210 914 300 910 430Z"/><path class="ln" d="M818 190H892M816.1 216H894M814.1 242H895.9M812.2 268H897.9M810.2 294H899.8M808.3 320H901.8M806.3 346H903.7M804.4 372H905.7M802.4 398H907.6M800.5 424H909.6"/><path class="dk" d="M847 430V176H863V430Z"/><path d="M790 430C784 290 790 190 814 118L821 124C797 200 792 290 797 430Z"/><path d="M806 430C800 290 806 190 826 104L833 110C813 200 808 290 813 430Z"/><path d="M904 430C910 290 904 190 884 104L891 110C911 200 906 290 911 430Z"/><path d="M920 430C926 290 920 190 896 118L903 124C927 200 922 290 927 430Z"/><path d="M820 160L828 146H950L958 154L950 162H828Z"/><path d="M990 430L1075 292L1160 430Z"/><path class="ln" d="M1075 292V430M1018.9 383.08H1131.1M1046.95 337.53999999999996H1103.05M1018.9 383.08L1075 430L1131.1 383.08"/><path d="M1160 430L1227 322L1294 430Z"/><path class="ln" d="M1227 322V430M1182.78 393.28H1271.22M1204.89 357.64H1249.11M1182.78 393.28L1227 430L1271.22 393.28"/>
+<path d="M1310 430V340L1336 314H1384L1400 330V430Z"/><path class="dk" d="M1322 430V348L1342 328H1376L1388 340V430Z"/>
+<path d="M686 430V384L696 374H744L754 384V430Z"/><path class="dk" d="M704 430V394L710 388H730L736 394V430Z"/>
+<path class="deck" d="M24 430H1416L1402 455H1360L1346 474H94L80 455H38Z"/><path class="ln" d="M38 455H1402M150 474V455M330 474V455M510 474V455M690 474V455M750 474V455M930 474V455M1110 474V455M1290 474V455"/></g>
+<path class="glow" d="M175 514L156 640H224L205 514Z"/><path class="nac" d="M168 474H212L216 496L205 514H175L164 496Z"/><path class="jet" d="M177 514H203"/><path class="glow" d="M315 514L296 640H364L345 514Z"/><path class="nac" d="M308 474H352L356 496L345 514H315L304 496Z"/><path class="jet" d="M317 514H343"/><path class="glow" d="M545 514L526 640H594L575 514Z"/><path class="nac" d="M538 474H582L586 496L575 514H545L534 496Z"/><path class="jet" d="M547 514H573"/><path class="glow" d="M865 514L846 640H914L895 514Z"/><path class="nac" d="M858 474H902L906 496L895 514H865L854 496Z"/><path class="jet" d="M867 514H893"/><path class="glow" d="M1095 514L1076 640H1144L1125 514Z"/><path class="nac" d="M1088 474H1132L1136 496L1125 514H1095L1084 496Z"/><path class="jet" d="M1097 514H1123"/><path class="glow" d="M1235 514L1216 640H1284L1265 514Z"/><path class="nac" d="M1228 474H1272L1276 496L1265 514H1235L1224 496Z"/><path class="jet" d="M1237 514H1263"/>
+<path class="sh" d="M704 455V1390M736 455V1390"/><path class="shx" d="M707 474L733 516M733 474L707 516M707 474H733M707 516L733 558M733 516L707 558M707 516H733M707 558L733 600M733 558L707 600M707 558H733M707 600L733 642M733 600L707 642M707 600H733M707 642L733 684M733 642L707 684M707 642H733M707 684L733 726M733 684L707 726M707 684H733M707 726L733 768M733 726L707 768M707 726H733M707 768L733 810M733 768L707 810M707 768H733M707 810L733 852M733 810L707 852M707 810H733M707 852L733 894M733 852L707 894M707 852H733M707 894L733 936M733 894L707 936M707 894H733M707 936L733 978M733 936L707 978M707 936H733M707 978L733 1020M733 978L707 1020M707 978H733M707 1020L733 1062M733 1020L707 1062M707 1020H733M707 1062L733 1104M733 1062L707 1104M707 1062H733M707 1104L733 1146M733 1104L707 1146M707 1104H733M707 1146L733 1188M733 1146L707 1188M707 1146H733M707 1188L733 1230M733 1188L707 1230M707 1188H733M707 1230L733 1272M733 1230L707 1272M707 1230H733M707 1272L733 1314M733 1272L707 1314M707 1272H733M707 1314L733 1356M733 1314L707 1356M707 1314H733M707 1356L733 1398M733 1356L707 1398M707 1356H733"/>
+<path class="low" d="M0 1500V1236H70V1190H92V1236H150V1130H176V1100H214V1130H258V1262H330V1206H352V1168H360V1206H420V1080H436V1052H508V1080H524V1240H590V1180H648V1290H690V1330H750V1290H796V1150H810V1118H822V1060H828V1118H880V1150H892V1226H960V1176H1040V1096H1060V1070H1118V1096H1136V1250H1200V1160H1214V1110H1220V1160H1290V1216H1350V1140H1392V1184H1440V1500Z"/>
+<path class="lowl" d="M436 1080V1240M508 1080V1240M1060 1096V1250M1118 1096V1250M176 1130V1262M258 1262H330M524 1240H590M892 1226H960M0 1300H690M750 1300H1440M590 1200H648M1136 1196H1200"/>
+<g class="win"><path d="M462 1120h8M478 1120h8M462 1146h8M1084 1140h8M1084 1166h8M196 1170h8M846 1190h8M620 1230h8M1254 1200h8"/></g>
+<path class="sta" d="M690 1500V1346L702 1334H738L750 1346V1500Z"/><path class="stal" d="M700 1334V1392M740 1334V1392M690 1392H750"/>
+<g class="car"><path d="M708 478H732L738 484V530L732 536H708L702 530V484Z"/><path class="carw" d="M710 486H730V526H710Z"/></g>
+</svg><p class="tag" style="top:43.5%">Thrusters</p><p class="tag" style="top:62%">Lift shaft</p><p class="tag dark" style="top:86%">Cyber City</p></div>
+</section>
+<section class="s-cyber lower" id="cyber-city" data-stop="Cyber City">
+<div class="wrap"><h2 class="huge">Cyber City</h2><figure class="bolt cy-pic"><img src="./img/under-the-city-1306.webp" srcset="./img/under-the-city-480.webp 480w, ./img/under-the-city-800.webp 800w, ./img/under-the-city-1306.webp 1306w" sizes="100vw" width="1306" height="555" alt="The underside of the upper city seen from Cyber City, with two thrusters burning, the lift shaft going up and a dark tower with cyan windows." loading="lazy" decoding="async"></figure><div class="prose cols"><p>Dark, worn and grimy, directly beneath the white avenues. Nova Umbrella Corp works down here.</p>
+<p>So does <a href="./characters/da-ji/">Da Ji</a>, who runs the chemistry lab, builds the androids and keeps order.</p>
+<p><a href="./city/#cyber-city">Places in the under city</a></p></div></div>
+</section>
+<section class="s-androids lower" id="the-androids" data-stop="The androids">
+<div class="wrap and-in"><figure class="bolt"><img src="./img/android-split-400.webp" srcset="./img/android-split-400.webp 400w" sizes="(max-width:760px) 90vw, 400px" width="400" height="832" alt="The android body shown half and half: the left side smooth and white, the right side dark, scratched and rusty with a red eye." loading="lazy" decoding="async"><figcaption>Concept art</figcaption></figure><div><h2>One body, two finishes</h2><div class="prose"><p>White in Nova Starfall. Dark and worn in Nova Umbrella Corp.</p>
+<p>Da Ji builds them. Every android begins powered down and blank, knowing nothing of who it is. Once awake they learn and grow, and each keeps its own page.</p>
+<p>None has been woken yet.</p>
+<p><a href="./characters/">Meet the characters</a></p></div></div></div>
+</section>
+<section class="s-news lower" id="news" data-stop="News">
+<div class="wrap news-in"><h2>Latest from the city</h2><article class="post" id="2026-12-26-characters"><p class="when"><time datetime="2026-12-26">26 December 2026</time></p><div><h3>The characters have their own pages</h3><div class="prose"><p>The people of both cities and the first two androids now have a page each. <a href="./characters/">Meet the characters</a></p></div></div></article><article class="post" id="2026-12-26-open"><p class="when"><time datetime="2026-12-26">26 December 2026</time></p><div><h3>The Nova Starfall website is open</h3><div class="prose"><p>The story, a guide to both cities, walking routes and the first characters are here. More photos and stories will follow as the city grows.</p></div></div></article><p><a href="./news/">All news</a></p></div>
+</section>
+</main>
+<footer class="foot lower">
+<div class="foot-in">
+<img class="kk" src="./img/kk-logo-480.webp" srcset="./img/kk-logo-480.webp 480w" sizes="132px" width="1024" height="1024" alt="Katana &amp; Kiko Studio: a neon pink blossom in a cyan hexagon, crossed by a katana." loading="lazy" decoding="async">
+<div><p>Nova Starfall is an official sim of <a href="https://slcoloniesroleplay.com">SL Colonies Roleplay</a>, brought to you by <a href="https://katanakiko.studio">K&amp;K Studios</a>.</p>
+<p class="quiet">Second Life is a trademark of Linden Research, Inc. This site is not run by Linden Lab.</p>
+</div>
+</div>
+</footer>
 </body>
 </html>
